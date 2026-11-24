@@ -14,8 +14,4 @@
 | [MusicFy](https://github.com/nvrrmindd/MusicFy) | Web platform about artists, albums and song lyric annotations | Angular, Django |
 | [QueenCodes 2025](https://github.com/nvrrmindd/QueenCodes2025) | CodeForces competition. | C++ |
 
-# My Hackathons
-- 🥇 **1st place**: QueenCODES 2025
-- 🏅 **4th place**: Women in STEM WISH (Freedom Finance ML case, ~140 applicants)
-- 🎤 **Finalist (Top-15)**: Women in Tech Teens Challenge 2026 (Women in Tech KZ). Team captain, lead developer for *Trustable?*
-- 📊 **Finalist (Top-8)**: STAT.DATATHON-2026, Team captain, lead developert of project *Provable*
+
